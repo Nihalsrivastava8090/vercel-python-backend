@@ -1,0 +1,10 @@
+flask
+flask-cors
+deepface
+opencv-python-headless
+tensorflow
+keras
+gdown
+numpy
+pandas
+gunicorn
